@@ -1,0 +1,7 @@
+interface:
+  display_name: "ELI5"
+  short_description: "Explain technical topics in plain short sentences"
+  default_prompt: "Use $eli5 to explain this in simple non-technical language."
+
+policy:
+  allow_implicit_invocation: true

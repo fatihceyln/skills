@@ -14,6 +14,25 @@ For a non-interactive global install:
 npx skills add https://github.com/fatihceyln/skills.git -g -y
 ```
 
+## ELI5 (Explain Like I'm 5)
+
+Ask a technical question; get a plain answer a non-engineer can follow. Short sentences. Everyday words. No jargon.
+
+Use when you want something explained simply. Trigger with phrases like "ELI5", "explain simply", or "non-technical".
+
+### Example
+
+**Prompt**
+
+> eli5: What is a CDN?
+
+**Response** (ELI5)
+
+> A CDN is a network of copy sites for your website’s files.  
+> Instead of every visitor fetching from your main server, they get a nearby copy.  
+> Think of it like local grocery stores instead of one warehouse across the country.  
+> Pages load faster because the trip is shorter.
+
 ## KISS (Keep It Stupid Simple)
 
 Ask a complex question; get a fast answer in **at most two sentences**. No essays, no bullet lists, no “it depends” chapters — just the core point.
