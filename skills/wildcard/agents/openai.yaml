@@ -1,0 +1,7 @@
+interface:
+  display_name: "Wildcard"
+  short_description: "Think outside the usual patterns and compare unconventional options honestly"
+  default_prompt: "Use $wildcard to find unconventional alternatives to this approach."
+
+policy:
+  allow_implicit_invocation: true
